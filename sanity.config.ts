@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'Grid Aero',
 
-  projectId: 'mgw40rjb',
+  projectId: 'vtzazpjo',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
